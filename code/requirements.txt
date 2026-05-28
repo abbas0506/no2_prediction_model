@@ -1,0 +1,33 @@
+# ============================================================
+# Object-Oriented NO2 Analysis Over Pakistan
+# Phase 1 – GEE Extraction & Preprocessing
+# ============================================================
+
+# Google Earth Engine
+earthengine-api>=0.1.400
+
+# Interactive GEE + geospatial
+geemap>=0.34.0
+
+# Geospatial vector/raster
+geopandas>=1.0.0
+shapely>=2.0.0
+fiona>=1.10.0
+pyproj>=3.7.0
+
+# Data & numerics
+pandas>=2.2.0
+numpy>=2.0.0
+
+# Visualisation
+matplotlib>=3.9.0
+
+# Jupyter
+ipykernel>=6.29.0
+ipywidgets>=8.1.0
+notebook>=7.2.0
+jupyterlab>=4.2.0
+
+# Utilities
+tqdm>=4.66.0
+requests>=2.32.0
