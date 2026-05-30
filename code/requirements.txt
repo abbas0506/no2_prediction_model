@@ -33,10 +33,12 @@ tqdm>=4.66.0
 requests>=2.32.0
 
 # NetCDF / raster I/O
+rasterio>=1.4.0
 rioxarray>=0.17.0
 xarray>=2024.1.0
 netCDF4>=1.6.5
 dask>=2024.5.0        # lazy chunked I/O for memory-safe NetCDF combine
+cdsapi>=0.7.5         # Copernicus Climate Data Store client for ERA5 download
 
 # GEE xarray backend (stream EE collections directly into xarray)
 xee>=0.0.9
@@ -45,3 +47,8 @@ xee>=0.0.9
 osmnx>=1.9.0          # OpenStreetMap road/landuse download
 scipy>=1.13.0         # distance_transform_edt for background masking
 scikit-learn>=1.5.0   # DBSCAN clustering for fire/NTL points
+
+# Modeling and tuning (notebook 05)
+xgboost>=2.1.0        # gradient boosted trees for NO2 prediction and gap filling
+optuna>=4.0.0         # hyperparameter optimization for XGBoost
+shap>=0.47.0          # SHAP explainability for the trained XGBoost model
